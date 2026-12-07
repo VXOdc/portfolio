@@ -117,15 +117,7 @@ export const PROJECTS = [
     artStyle: 'syllastudy',
     tags: ['AI', 'Education'],
   },
-  {
-    id: 'ocnsitecnty',
-    title: 'Ocnsitecnty',
-    description: '',
-    artLabel: 'Ocnsitecnty',
-    artKicker: '',
-    tags: [],
-  },
-];
+ ];
 
 export const CERTS = [
   { title: 'Claude with Anthropic API', issuer: 'Anthropic', date: 'May 2026' },
