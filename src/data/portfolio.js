@@ -24,7 +24,7 @@ export const PROJECTS = [
     date: 'November 2026',
     description: 'Flagship project.',
     url: 'https://stillgoodfood.vercel.app/',
-    image: '/projects/nookorgni-labs-logo.png',
+    image: '/https://i.ibb.co/tT9q9477/Screenshot-2026-12-06-at-8-27-40-PM.png" alt="Screenshot-2026-12-06-at-8-27-40-PM',
     imageAlt: '',
     artLabel: 'Still Good',
     artKicker: 'Flagship project',
