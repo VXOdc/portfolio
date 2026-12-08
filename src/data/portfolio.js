@@ -149,6 +149,13 @@ export const LEADERSHIP = [
     desc: 'Co-leads a 60+ member club at Santa Clara High School focused on debate, philosophy, economics, and critical thinking.',
     skills: ['Leadership', 'Debate', 'Community'],
   },
+   {
+    role: 'President & Founder',
+    org: 'Cybersecurity Club ',
+    period: 'August 2026 — Present',
+    desc: 'Co-leads a 50+ member club at Santa Clara High School that promotes awareness and understanding of cybersecurit ',
+    skills: ['Leadership', 'Cybersecurity', 'Community'],
+  },
 ];
 
 export const MARQUEE_ITEMS = [
